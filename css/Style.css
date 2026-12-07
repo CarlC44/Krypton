@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: "Exo 2", sans-serif;
+    background-color: #2b2f33;
+    color: #e0e0e0;
+    background-position: fixed;
+}
+
+a{
+    color:lightblue;
+    text-decoration: none;
+}
+a:hover{
+  text-decoration: none;
+  color:#354240;
+}
+#corps{
+   display: flex; 
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+#text{ 
+    padding: 20px 20px 20px 20px;
+    text-align: center;
+ }
+    
+#Footer{
+    text-align: center;
+}
+
+#head{
+    text-align: center;
+}
+#img{
+    text-align: center;
+}
+
+#navigation ul {
+    list-style-type:none;
+    display: flex;
+    flex-direction: row;
+    justify-content : space-around;
+    font-family: 'Exo 2', sans-serif;
+ 
+}
+
+#navigation a {
+    text-decoration:none;
+}
+#tab{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+#paragraph{
+    text-align: center;
+    width: 900px;
+   
+}
+
+
+@media screen and (max-width:640px) {
+    #navigation ul{
+        font-size: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    
+        
+    }
+    #corps{
+        font-size: 10px;
+    }
+    #Footer{
+        font-size: 10px;
+    }
+    body{
+        height: 50%;
+    }
+    #img{
+        height: 80%;
+        position: relative;
+    }
+    #diapo{
+        height: 80%;
+    }
+    
+}
+#tab table {
+    width: 50%;
+    margin:auto
+  }
+
+#tab th, #tab td {
+    text-align: center;
+}
+
+.carousel-inner img {
+    height: 500px; /* Ajustez cette valeur selon vos besoins */
+    object-fit: cover; /* Pour que l'image s'adapte sans déformer */
+    width: 100%;
+}
+
+.carousel-item {
+    transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+    opacity: 0;
+  }
+  
+  .carousel-item.active {
+    opacity: 1;
+  }
+  
