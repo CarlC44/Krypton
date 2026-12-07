@@ -27,13 +27,13 @@ let page = 1;  //page choisie par l'utilisateur
            
        startIndex=(page-1)*pageSize;
        endIndex=startIndex+pageSize-1;//Calculer nbPage    
-      if(endIndex >x.length){
+      if(endIndex >= x.length){
         endIndex=x.length-1;
       }
     //Calculer startIndex et endIndex    
 
     //Mettre à jour la boucle en tenant compte startIndex et endIndex
-    for (i = startIndex; i < endIndex; i++) {        
+    for (i = startIndex; i <= endIndex; i++) {        
             table += "<tr><td>" +
             x[i].getElementsByTagName("contenu")[0].textContent +
             "</td><td>        " +
@@ -75,7 +75,6 @@ let page = 1;  //page choisie par l'utilisateur
                
                 }
                 document.getElementById("data").innerHTML = table;
-                loadPage(pageNumber);
             
         }
 

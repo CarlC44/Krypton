@@ -15,21 +15,21 @@
         <id>2</id>
         <thematique>Problèmes</thematique>
         <contenu>Quelle est la principale conséquence de la déforestation ?</contenu>
-        <response1>Augmentation de la biodiversité</response1>
+        <response1>Formation de nouvelles montagnes</response1>
         <response2>Réduction de la qualité de l'air</response2>
-        <response3>Formation de nouvelles montagnes</response3>
-        <response4>Régénération des sols</response4>
+        <response3>Régénération des sols</response3>
+        <response4>Augmentation de la biodiversité</response4>
         <bonne_reponse>2</bonne_reponse>
     </question>
     <question>
         <id>3</id>
         <thematique>Problèmes</thematique>
         <contenu>Quel pourcentage de l'eau sur Terre est potable ?</contenu>
-        <response1>50%</response1>
-        <response2>3%</response2> 
-        <response3>25%</response3>
-        <response4>10%</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>25%</response1>
+        <response2>10%</response2> 
+        <response3>50%</response3>
+        <response4>3%</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>4</id>
@@ -37,37 +37,37 @@
         <contenu>Quel est l'impact principal des émissions de CO2 sur l'océan ?</contenu>
         <response1>Augmentation du pH</response1>
         <response2>Acidification</response2>
-        <response3>Renforcement des courants</response3>
-        <response4>Création d'îles</response4>
+        <response3>Création d'îles</response3>
+        <response4>Renforcement des courants</response4>
         <bonne_reponse>2</bonne_reponse>
     </question>
     <question>
         <id>5</id>
         <thematique>Problèmes</thematique>
         <contenu>Qu'est-ce qui contribue au trou dans la couche d'ozone ?</contenu>
-        <response1>Les émissions de CO2</response1>
-        <response2>les CFC</response2>
-        <response3>La vapeur d'eau</response3>
-        <response4>Le méthane</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>La vapeur d'eau</response1>
+        <response2>Le méthane</response2>
+        <response3>Les émissions de CO2</response3>
+        <response4>les CFC</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>6</id>
         <thematique>Problèmes</thematique>
         <contenu>Quelle source d'énergie est la plus polluante ?</contenu>
-        <response1>Le solaire</response1>
-        <response2>Le charbon</response2>
+        <response1>Le charbon</response1>
+        <response2>Le solaire</response2>
         <response3>Le vent</response3>
         <response4>L'hydrogène</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>7</id>
         <thematique>Problèmes</thematique>
         <contenu>Quelle activité humaine émet le plus de méthane ?</contenu>
-        <response1>La pêche</response1>
+        <response1>L'exploitation minière</response1>
         <response2>L'élevage</response2>
-        <response3>L'exploitation minière</response3>
+        <response3>La pêche</response3>
         <response4>La construction de routes</response4>
         <bonne_reponse>2</bonne_reponse>
     </question>
@@ -75,31 +75,31 @@
         <id>8</id>
         <thematique>Problèmes</thematique>
         <contenu>Quel secteur utilise le plus d'eau douce ?</contenu>
-        <response1>La technologie</response1>
-        <response2>L'agriculture</response2>
-        <response3>Le tourisme</response3>
-        <response4>Le commerce</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>L'agriculture</response1>
+        <response2>Le tourisme</response2>
+        <response3>Le commerce</response3>
+        <response4>La technologie</response4>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>9</id>
         <thematique>Problèmes</thematique>
         <contenu>Qu'est-ce qui augmente le plus la température des océans ?</contenu>
-        <response1>Les éruptions volcaniques</response1>
+        <response1>Les courants marins</response1>
         <response2>Les émissions de gaz à effet de serre</response2>
-        <response3>La déforestation</response3>
-        <response4>Les courants marins</response4>
+        <response3>Les éruptions volcaniques</response3>
+        <response4>La déforestation</response4>
         <bonne_reponse>2</bonne_reponse>
     </question>
     <question>
         <id>10</id>
         <thematique>Problèmes</thematique>
         <contenu>Quel type de pollution est causé par les plastiques ?</contenu>
-        <response1>Pollution sonore</response1>
-        <response2>Pollution des océans</response2>
-        <response3>Pollution lumineuse</response3>
+        <response1>Pollution des océans</response1>
+        <response2>Pollution lumineuse</response2>
+        <response3>Pollution sonore</response3>
         <response4>Pollution radioactive</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>1</bonne_reponse>
     </question>
 
     <!-- Thème 2: Krypton - Écologie et Ressources -->
@@ -107,91 +107,91 @@
         <id>11</id>
         <thematique>Krypton</thematique>
         <contenu>Quel minéral sur Krypton est crucial pour la survie de la civilisation ?</contenu>
-        <response1>L'Unobtanium</response1>
-        <response2>Le Cristallium</response2>
-        <response3>Le Fer céleste</response3>
-        <response4>L'Or</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>Le Fer céleste</response1>
+        <response2>L'Unobtanium</response2>
+        <response3>L'Or</response3>
+        <response4>Le Cristallium</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>12</id>
         <thematique>Krypton</thematique>
         <contenu>Quels sont les effets des radiations de Kryptonite sur l'environnement ?</contenu>
-        <response1>Amélioration des récoltes</response1>
-        <response2>Pollution des sols</response2>
-        <response3>Érosion des montagnes</response3>
+        <response1>Érosion des montagnes</response1>
+        <response2>Amélioration des récoltes</response2>
+        <response3>Pollution des sols</response3>
         <response4>Assainissement de l'air</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>3</bonne_reponse>
     </question>
     <question>
         <id>13</id>
         <thematique>Krypton</thematique>
         <contenu>Comment les habitants de Krypton traitent-ils les déchets toxiques ?</contenu>
         <response1>En les enterrant profondément</response1>
-        <response2>En les stockant dans des capsules énergétiques</response2>
-        <response3>En les laissant à la surface</response3>
-        <response4>En les jetant dans les océans</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response2>En les jetant dans les océans</response2>
+        <response3>En les stockant dans des capsules énergétiques</response3>
+        <response4>En les laissant à la surface</response4>
+        <bonne_reponse>3</bonne_reponse>
     </question>
     <question>
         <id>14</id>
         <thematique>Krypton</thematique> 
         <contenu>Quelle énergie renouvelable est la plus utilisée sur Krypton ?</contenu>
         <response1>L'énergie solaire</response1>
-        <response2>L'énergie des cristaux</response2>
-        <response3>L'énergie de l'atmosphère</response3>
-        <response4>L'énergie hydraulique</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response2>L'énergie hydraulique</response2>
+        <response3>L'énergie des cristaux</response3>
+        <response4>L'énergie de l'atmosphère</response4>
+        <bonne_reponse>3</bonne_reponse>
     </question>
     <question>
         <id>15</id>
         <thematique>Krypton</thematique> 
         <contenu>Quelle est la cause principale de la destruction des écosystèmes sur Krypton ?</contenu>
         <response1>Les tempêtes électromagnétiques</response1>
-        <response2>Les éruptions de Kryptonite</response2>
-        <response3>Les tremblements de terre</response3>
-        <response4>Les migrations animales</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response2>Les tremblements de terre</response2>
+        <response3>Les migrations animales</response3>
+        <response4>Les éruptions de Kryptonite</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>16</id>
         <thematique>Krypton</thematique>
         <contenu>Quelle ressource est rare mais précieuse pour la technologie kryptonienne ?</contenu>
-        <response1>Le Granit</response1>
-        <response2>Le Vintarium</response2>
-        <response3>L'Argile</response3>
-        <response4>Le Cuivre</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>Le Vintarium</response1>
+        <response2>Le Granit</response2>
+        <response3>Le Cuivre</response3>
+        <response4>L'Argile</response4>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>17</id>
         <thematique>Krypton</thematique>
         <contenu>Quelle mesure écologique est prioritaire sur Krypton ?</contenu>
-        <response1>Construire des mégapoles</response1>
-        <response2>Planter des cristaux-énergie</response2>
-        <response3>Assécher les rivières</response3>
-        <response4>Exploiter les gaz de surface</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>Assécher les rivières</response1>
+        <response2>Exploiter les gaz de surface</response2>
+        <response3>Construire des mégapoles</response3>
+        <response4>Planter des cristaux-énergie</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>18</id>
         <thematique>Krypton</thematique>
         <contenu>Comment Krypton gère-t-elle les ressources épuisables ?</contenu>
-        <response1>En les gaspillant</response1>
-        <response2>En les économisant strictement</response2>
-        <response3>En les exportant</response3>
+        <response1>En les exportant</response1>
+        <response2>En les gaspillant</response2>
+        <response3>En les économisant strictement</response3>
         <response4>En les détruisant</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>3</bonne_reponse>
     </question>
     <question>
         <id>19</id>
         <thematique>Krypton</thematique>
         <contenu>Quelle est une menace constante pour la biodiversité kryptonienne ?</contenu>
-        <response1>Les éclairs</response1>
-        <response2>Les tempêtes de particules</response2>
+        <response1>Les tempêtes de particules</response1>
+        <response2>Les pluies de pierres</response2>
         <response3>Les avalanches de glace</response3>
-        <response4>Les pluies de pierres</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response4>Les éclairs</response4>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>20</id>
@@ -210,99 +210,99 @@
         <thematique>Solutions</thematique>
         <contenu>Comment réduire efficacement la consommation d'énergie chez soi ?</contenu>
         <response1>Utiliser des appareils gourmands en énergie</response1>
-        <response2>Installer des ampoules LED</response2>
-        <response3>Ne pas isoler sa maison</response3>
-        <response4>Chauffer en permanence</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response2>Chauffer en permanence</response2>
+        <response3>Installer des ampoules LED</response3>
+        <response4>Ne pas isoler sa maison</response4>
+        <bonne_reponse>3</bonne_reponse>
     </question>
     <question>
         <id>22</id>
         <thematique>Solutions</thematique>
         <contenu>Quel est le meilleur moyen de lutter contre la pollution plastique ?</contenu>
-        <response1>Recycler les plastiques</response1>
-        <response2>Limiter leur production</response2>
+        <response1>Brûler les plastiques</response1>
+        <response2>Recycler les plastiques</response2>
         <response3>Utiliser plus de plastique</response3>
-        <response4>Brûler les plastiques</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response4>Limiter leur production</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>23</id>
         <thematique>Solutions</thematique>
         <contenu>Quel est l'avantage des énergies renouvelables ?</contenu>
-        <response1>Elles sont limitées</response1>
-        <response2>Non polluantes</response2>
-        <response3>Consomment beaucoup d'eau</response3>
-        <response4>Très coûteuses</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>Très coûteuses</response1>
+        <response2>Consomment beaucoup d'eau</response2>
+        <response3>Elles sont limitées</response3>
+        <response4>Non polluantes</response4>
+        <bonne_reponse>4</bonne_reponse>
     </question>
     <question>
         <id>24</id>
         <thematique>Solutions</thematique>
         <contenu>Quelle solution réduit le gaspillage alimentaire ?</contenu>
-        <response1>Jeter de la nourriture encore comestible</response1>
+        <response1>Prendre trop de nourriture</response1>
         <response2>Faire du compost</response2>
         <response3>Ignorer les dates de péremption</response3>
-        <response4>Prendre trop de nourriture</response4>
+        <response4>Jeter de la nourriture encore comestible</response4>
         <bonne_reponse>2</bonne_reponse>
     </question>
     <question>
         <id>25</id>
         <thematique>Solutions</thematique>
         <contenu>Quel type de transport est le plus écologique ?</contenu>
-        <response1>La voiture diesel</response1>
-        <response2>Le vélo</response2>
-        <response3>L'avion</response3>
-        <response4>Le bateau de croisière</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>Le bateau de croisière</response1>
+        <response2>L'avion</response2>
+        <response3>Le vélo</response3>
+        <response4>La voiture diesel</response4>
+        <bonne_reponse>3</bonne_reponse>
     </question>
     <question>
         <id>26</id>
         <thematique>Solutions</thematique>
         <contenu>Quelle technologie aide à filtrer l'air des villes ?</contenu>
-        <response1>Les moteurs thermiques</response1>
+        <response1>Les panneaux acoustiques</response1>
         <response2>Les filtres à particules fines</response2>
-        <response3>Les climatiseurs classiques</response3>
-        <response4>Les panneaux acoustiques</response4>
+        <response3>Les moteurs thermiques</response3>
+        <response4>Les climatiseurs classiques</response4>
         <bonne_reponse>2</bonne_reponse>
     </question>
     <question>
         <id>27</id>
         <thematique>Solutions</thematique>
         <contenu>Quel geste quotidien peut réduire l'empreinte carbone ?</contenu>
-        <response1>Utiliser une voiture thermique</response1>
-        <response2>Se déplacer à vélo</response2>
-        <response3>Laisser les appareils en veille</response3>
+        <response1>Se déplacer à vélo</response1>
+        <response2>Laisser les appareils en veille</response2>
+        <response3>Utiliser une voiture thermique</response3>
         <response4>Prendre l'avion souvent</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>28</id>
         <thematique>Solutions</thematique>
         <contenu>Quelle action protège les océans de la pollution ?</contenu>
-        <response1>Déverser des produits chimiques</response1>
-        <response2>Nettoyer les plages</response2>
+        <response1>Nettoyer les plages</response1>
+        <response2>Déverser des produits chimiques</response2>
         <response3>Pêcher sans limites</response3>
         <response4>Exploiter les fonds marins</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>29</id>
         <thematique>Solutions</thematique>
         <contenu>Quel matériau est le plus écologique pour la construction ?</contenu>
-        <response1>Le béton armé</response1>
-        <response2>Le bambou</response2>
-        <response3>L'acier inoxydable</response3>
-        <response4>Le PVC</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <response1>Le bambou</response1>
+        <response2>Le béton armé</response2>
+        <response3>Le PVC</response3>
+        <response4>L'acier inoxydable</response4>
+        <bonne_reponse>1</bonne_reponse>
     </question>
     <question>
         <id>30</id>
         <thematique>Solutions</thematique>
         <contenu>Quelle politique aide à réduire les déchets plastiques ?</contenu>
         <response1>Supprimer le recyclage</response1>
-        <response2>Interdire les sacs en plastique</response2>
-        <response3>Subventionner les plastiques</response3>
+        <response2>Subventionner les plastiques</response2>
+        <response3>Interdire les sacs en plastique</response3>
         <response4>Encourager l'utilisation unique</response4>
-        <bonne_reponse>2</bonne_reponse>
+        <bonne_reponse>3</bonne_reponse>
     </question>
 </data>

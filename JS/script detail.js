@@ -24,7 +24,7 @@ let xmlhttp = new XMLHttpRequest(); // creation de l'objet XMLHttpRequest
         let xmlDoc = xmlhttp.responseXML;
         data=[]
         let x = xmlDoc.getElementsByTagName("question");
-        for(let i=0;i<x.length-1;i++){
+        for(let i=0;i<x.length;i++){
           if(x[i].getElementsByTagName("thematique")[0].textContent==questionid){
             data.push(x[i]);//ajoute les questions dans le tableau data pour pouvoir l'afficher dans displaydata selon l'indice de la question
           }
@@ -72,29 +72,27 @@ let xmlhttp = new XMLHttpRequest(); // creation de l'objet XMLHttpRequest
      
 
 
-      if(numQuestion<data.length){
-        if(reponse1.checked==true || reponse2.checked==true||reponse3.checked==true||reponse4.checked==true){
+      if(reponse1.checked==true || reponse2.checked==true||reponse3.checked==true||reponse4.checked==true){
+        // numéro de la bonne réponse, lu dans bdd.xml
+        let bonne=data[numQuestion].getElementsByTagName("bonne_reponse")[0].textContent.trim();
+        if(document.getElementById("reponse"+bonne).checked){
+           cnt+=5; //ajoute 5 points si la bonne réponse est cochée
+        } else{
+          cnt-=1 //retire 1 point si une autre réponse est cochée
+        }
+        score.push(cnt);// ajoute le score dans le tableau score
+        numQuestion+=1; //on passe à la question suivante après que l'utilisateur ait coché au moins une case
 
-          numQuestion+=1; //on passe à la question suivante après que l'utilisateur ait coché au moins une case
-          if(reponse2.checked){
-             cnt+=5; //ajoute 5 points si la réponse2 puisque c'est la bonne réponse est cochée
-          
-          } else{
-            cnt-=1 //retirer les points si une case autre la réponse 2 est cochée 
-          }
-          score.push(cnt);// ajoute le score dans le tableau score
+        if(numQuestion<data.length){
+          displayData(numQuestion);
+        } else {
+          document.getElementById("data").innerHTML="";
+          displayScore(); //plus de question : on affiche directement le score
         }
-        else {
-          alert("Veuiller choisir une reponse"); //afficher un message si aucune des cases n'est cochée
-        }
-        
       }
-      else{
-            
-            displayScore();
+      else {
+        alert("Veuillez choisir une réponse"); //afficher un message si aucune des cases n'est cochée
       }
-       
-      displayData(numQuestion);
 
     }
 
@@ -133,7 +131,7 @@ let xmlhttp = new XMLHttpRequest(); // creation de l'objet XMLHttpRequest
     let table = "<p class='text-center'>";
 
     
-       table += "<p> Vous avez " + cnt+ " /50 points </p>"
+       table += "<p> Vous avez " + cnt+ " / " + data.length*5 + " points </p>"
     
    
 
