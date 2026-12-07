@@ -12,6 +12,15 @@
         <title>
             Krypton
         </title>
+        <style>
+                        /* Page Jouer : les 3 cartes côte à côte */
+            #corps.cartes {
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: stretch;
+                gap: 2rem;
+            }
+        </style>
        
     </head>
     <body class="bg-dark text-light" onload="loadXMLDoc()"> 
@@ -37,7 +46,7 @@
         <!--------------------------------------entête------------------------------------------>
          <hr>
         <!--------------------------------------corps-------------------------------------->
-       <div id="corps" class="d-flex justify-content-around  text-center">
+      <div id="corps" class="d-flex justify-content-around text-center cartes">
         <div class="card text-light" style="width: 18rem;">
             <img src="../img/Earth.webp" class="card-img-top">
             <div class="card-body bg-dark">
